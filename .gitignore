@@ -1,0 +1,12 @@
+# Secret API keys & environment variables
+.env
+
+# Python virtual environment & cache
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Local ChromaDB database files
+chroma_db/
+*.db
